@@ -1,0 +1,67 @@
+.matches-page {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.matches-hero { margin-bottom: 28px; }
+
+.matches-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.match-full-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.mutual-banner {
+  position: absolute;
+  top: -1px;
+  right: 16px;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 0 0 8px 8px;
+}
+
+.match-top {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 16px;
+  padding-top: 8px;
+}
+
+.match-avatar-wrap { position: relative; }
+
+.match-details { flex: 1; }
+
+.match-name-row { display: flex; align-items: center; gap: 8px; }
+.match-name-row h3 { font-size: 17px; font-weight: 700; }
+
+.match-college { font-size: 12px; color: var(--text-secondary); margin: 2px 0 6px; }
+.match-rating-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+
+.skill-exchange {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.skill-exchange-col { }
+.skill-exchange-label { font-size: 11px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; }
+.skill-exchange-tags { display: flex; flex-wrap: wrap; gap: 5px; }
+
+.match-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+
+.page-center { display: flex; align-items: center; justify-content: center; min-height: 60vh; }
+
+@media (max-width: 600px) {
+  .skill-exchange { grid-template-columns: 1fr; }
+}
